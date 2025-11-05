@@ -94,6 +94,8 @@ export class EventService {
             ads: true,
             channels: true,
             content: true,
+            ocr: true,
+            faces: true,
             labels: {
               include: {
                 label: {
@@ -135,6 +137,8 @@ export class EventService {
           ads: true,
           channels: true,
           content: true,
+          ocr: true,
+          faces: true,
           labels: {
             include: {
               label: {
