@@ -55,7 +55,7 @@
     "typescript": "^5.8.3"
   },
   "dependencies": {
-    "@prisma/client": "^6.13.0",
+    "@prisma/client": "^6.18.0",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.1",
@@ -66,6 +66,15 @@
     "jsonwebtoken": "^9.0.2",
     "morgan": "^1.10.1",
     "nodemailer": "^7.0.5",
+    "prisma": "^6.18.0",
     "zod": "^4.0.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankurauti1234/ott-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ankurauti1234/ott-backend/issues"
+  },
+  "homepage": "https://github.com/ankurauti1234/ott-backend#readme"
 }
